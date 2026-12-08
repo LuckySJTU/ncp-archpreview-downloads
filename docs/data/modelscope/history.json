@@ -2449,7 +2449,38 @@
         }
       ],
       "snapshot": "history/2026-12-07.json"
+    },
+    {
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T02:07:47Z",
+      "membershipHash": "bb2e08aabbe12bb4993af643d433ab21757b3db17ef10358f631018e0039e623",
+      "modelCount": 18,
+      "totals": {
+        "platformDownloads": 1017,
+        "likes": 8
+      },
+      "groups": [
+        {
+          "name": "Stage 1",
+          "modelCount": 14,
+          "platformDownloads": 831,
+          "likes": 4
+        },
+        {
+          "name": "DFlash",
+          "modelCount": 1,
+          "platformDownloads": 47,
+          "likes": 1
+        },
+        {
+          "name": "Stage 2",
+          "modelCount": 3,
+          "platformDownloads": 139,
+          "likes": 3
+        }
+      ],
+      "snapshot": "history/2026-12-08.json"
     }
   ],
-  "updatedAt": "2026-12-07T08:21:35Z"
+  "updatedAt": "2026-12-08T02:07:47Z"
 }
