@@ -2731,35 +2731,35 @@
     },
     {
       "date": "2026-12-17",
-      "generatedAt": "2026-12-17T13:14:55Z",
+      "generatedAt": "2026-12-17T22:09:32Z",
       "membershipHash": "bb2e08aabbe12bb4993af643d433ab21757b3db17ef10358f631018e0039e623",
       "modelCount": 18,
       "totals": {
-        "platformDownloads": 1197,
+        "platformDownloads": 1215,
         "likes": 8
       },
       "groups": [
         {
           "name": "Stage 1",
           "modelCount": 14,
-          "platformDownloads": 971,
+          "platformDownloads": 985,
           "likes": 4
         },
         {
           "name": "DFlash",
           "modelCount": 1,
-          "platformDownloads": 57,
+          "platformDownloads": 58,
           "likes": 1
         },
         {
           "name": "Stage 2",
           "modelCount": 3,
-          "platformDownloads": 169,
+          "platformDownloads": 172,
           "likes": 3
         }
       ],
       "snapshot": "history/2026-12-17.json"
     }
   ],
-  "updatedAt": "2026-12-17T13:14:55Z"
+  "updatedAt": "2026-12-17T22:09:32Z"
 }
