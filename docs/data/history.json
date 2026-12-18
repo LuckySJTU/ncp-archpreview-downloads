@@ -3363,12 +3363,12 @@
     },
     {
       "date": "2026-12-18",
-      "generatedAt": "2026-12-18T05:29:12Z",
+      "generatedAt": "2026-12-18T12:53:18Z",
       "membershipHash": "e6db5a2e1b9e0a895be0b0be8ce80a5c7c04a0a165bb4799cd5ca8f6e0bf421c",
       "modelCount": 18,
       "totals": {
-        "downloadsAllTime": 15551,
-        "downloads30d": 559,
+        "downloadsAllTime": 15553,
+        "downloads30d": 540,
         "likes": 21
       },
       "groups": [
@@ -3376,14 +3376,14 @@
           "name": "Stage 2",
           "modelCount": 3,
           "downloadsAllTime": 3865,
-          "downloads30d": 128,
+          "downloads30d": 126,
           "likes": 11
         },
         {
           "name": "Stage 1",
           "modelCount": 14,
-          "downloadsAllTime": 10684,
-          "downloads30d": 382,
+          "downloadsAllTime": 10686,
+          "downloads30d": 365,
           "likes": 10
         },
         {
@@ -3397,5 +3397,5 @@
       "snapshot": "history/2026-12-18.json"
     }
   ],
-  "updatedAt": "2026-12-18T05:29:12Z"
+  "updatedAt": "2026-12-18T12:53:18Z"
 }
