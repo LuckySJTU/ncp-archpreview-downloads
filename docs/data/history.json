@@ -3535,7 +3535,42 @@
         }
       ],
       "snapshot": "history/2026-12-22.json"
+    },
+    {
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T06:07:13Z",
+      "membershipHash": "e6db5a2e1b9e0a895be0b0be8ce80a5c7c04a0a165bb4799cd5ca8f6e0bf421c",
+      "modelCount": 18,
+      "totals": {
+        "downloadsAllTime": 15641,
+        "downloads30d": 537,
+        "likes": 21
+      },
+      "groups": [
+        {
+          "name": "Stage 2",
+          "modelCount": 3,
+          "downloadsAllTime": 3875,
+          "downloads30d": 117,
+          "likes": 11
+        },
+        {
+          "name": "Stage 1",
+          "modelCount": 14,
+          "downloadsAllTime": 10756,
+          "downloads30d": 375,
+          "likes": 10
+        },
+        {
+          "name": "DFlash",
+          "modelCount": 1,
+          "downloadsAllTime": 1010,
+          "downloads30d": 45,
+          "likes": 0
+        }
+      ],
+      "snapshot": "history/2026-12-23.json"
     }
   ],
-  "updatedAt": "2026-12-22T23:12:06Z"
+  "updatedAt": "2026-12-23T06:07:13Z"
 }
