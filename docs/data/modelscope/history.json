@@ -2917,18 +2917,18 @@
     },
     {
       "date": "2026-12-23",
-      "generatedAt": "2026-12-23T06:07:29Z",
+      "generatedAt": "2026-12-23T13:55:10Z",
       "membershipHash": "bb2e08aabbe12bb4993af643d433ab21757b3db17ef10358f631018e0039e623",
       "modelCount": 18,
       "totals": {
-        "platformDownloads": 1319,
+        "platformDownloads": 1332,
         "likes": 8
       },
       "groups": [
         {
           "name": "Stage 1",
           "modelCount": 14,
-          "platformDownloads": 1069,
+          "platformDownloads": 1079,
           "likes": 4
         },
         {
@@ -2940,12 +2940,12 @@
         {
           "name": "Stage 2",
           "modelCount": 3,
-          "platformDownloads": 187,
+          "platformDownloads": 190,
           "likes": 3
         }
       ],
       "snapshot": "history/2026-12-23.json"
     }
   ],
-  "updatedAt": "2026-12-23T06:07:29Z"
+  "updatedAt": "2026-12-23T13:55:10Z"
 }
