@@ -3850,7 +3850,42 @@
         }
       ],
       "snapshot": "history/2026-12-31.json"
+    },
+    {
+      "date": "2027-01-01",
+      "generatedAt": "2027-01-01T07:01:26Z",
+      "membershipHash": "e6db5a2e1b9e0a895be0b0be8ce80a5c7c04a0a165bb4799cd5ca8f6e0bf421c",
+      "modelCount": 18,
+      "totals": {
+        "downloadsAllTime": 15864,
+        "downloads30d": 538,
+        "likes": 21
+      },
+      "groups": [
+        {
+          "name": "Stage 2",
+          "modelCount": 3,
+          "downloadsAllTime": 3920,
+          "downloads30d": 108,
+          "likes": 11
+        },
+        {
+          "name": "Stage 1",
+          "modelCount": 14,
+          "downloadsAllTime": 10923,
+          "downloads30d": 391,
+          "likes": 10
+        },
+        {
+          "name": "DFlash",
+          "modelCount": 1,
+          "downloadsAllTime": 1021,
+          "downloads30d": 39,
+          "likes": 0
+        }
+      ],
+      "snapshot": "history/2027-01-01.json"
     }
   ],
-  "updatedAt": "2026-12-31T19:54:35Z"
+  "updatedAt": "2027-01-01T07:01:26Z"
 }
